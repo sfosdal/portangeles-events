@@ -351,6 +351,22 @@
    "time": "14:00",
    "url": "https://fieldhallevents.org/event/port-angeles-city-ballet-jffa-present-the-nutcracker/2026-12-06/",
    "type": "arts"
+  },
+  {
+   "venue": "Field Arts & Events Hall",
+   "title": "Winter Storytime with NOLS",
+   "date": "2026-12-09",
+   "time": "17:30",
+   "url": "https://fieldhallevents.org/event/winter-storytime/",
+   "type": "arts"
+  },
+  {
+   "venue": "Field Arts & Events Hall",
+   "title": "Films @ Field Hall: The Muppets Christmas Carol",
+   "date": "2026-12-09",
+   "time": "18:30",
+   "url": "https://fieldhallevents.org/event/films-field-hall-the-muppets-christmas-carol/",
+   "type": "arts"
   }
  ]
 }
