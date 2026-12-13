@@ -375,6 +375,22 @@
    "time": "19:00",
    "url": "https://fieldhallevents.org/event/moon-coin-productions-presents-an-abba-christmas-with-abra-cadabra/",
    "type": "arts"
+  },
+  {
+   "venue": "Field Arts & Events Hall",
+   "title": "Christmas in Washington Presents: Geoffrey Castle's Celtic Christmas 20th Anniversary Tour",
+   "date": "2026-12-12",
+   "time": "15:00",
+   "url": "https://fieldhallevents.org/event/christmas-in-washington-presents-geoffrey-castles-celtic-christmas-20th-anniversary-tour/2026-12-12/4/",
+   "type": "concert"
+  },
+  {
+   "venue": "Field Arts & Events Hall",
+   "title": "Christmas in Washington Presents: Geoffrey Castle's Celtic Christmas 20th Anniversary Tour",
+   "date": "2026-12-12",
+   "time": "19:00",
+   "url": "https://fieldhallevents.org/event/christmas-in-washington-presents-geoffrey-castles-celtic-christmas-20th-anniversary-tour/2026-12-12/2/",
+   "type": "concert"
   }
  ]
 }
