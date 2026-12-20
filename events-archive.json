@@ -439,6 +439,30 @@
    "time": "19:30",
    "url": "https://fieldhallevents.org/event/peter-rowan-sam-grisman-project/",
    "type": "concert"
+  },
+  {
+   "venue": "Field Arts & Events Hall",
+   "title": "Sequim City Band Presents: TubaChristmas",
+   "date": "2026-12-19",
+   "time": "12:00",
+   "url": "https://fieldhallevents.org/event/tubachristmas/",
+   "type": "concert"
+  },
+  {
+   "venue": "Field Arts & Events Hall",
+   "title": "Amanda Lynn Bacon: Tinsel & Twang",
+   "date": "2026-12-19",
+   "time": "14:00",
+   "url": "https://fieldhallevents.org/event/amanda-lynn-bacon-tinsel-twang-2/2026-12-19/1/",
+   "type": "concert"
+  },
+  {
+   "venue": "Field Arts & Events Hall",
+   "title": "Amanda Lynn Bacon: Tinsel & Twang",
+   "date": "2026-12-19",
+   "time": "19:30",
+   "url": "https://fieldhallevents.org/event/amanda-lynn-bacon-tinsel-twang-2/2026-12-19/2/",
+   "type": "concert"
   }
  ]
 }

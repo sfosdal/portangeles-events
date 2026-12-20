@@ -1,10 +1,8 @@
 {
  "links": {
-  "https://fieldhallevents.org/calendar/": "2026-12-17",
+  "https://fieldhallevents.org/calendar/": "2026-12-20",
   "https://fieldhallevents.org/event/ailey-ii/": "2026-12-18",
   "https://fieldhallevents.org/event/amanda-lynn-bacon-a-tribute-to-patsy-cline-2/": "2026-12-18",
-  "https://fieldhallevents.org/event/amanda-lynn-bacon-tinsel-twang-2/2026-12-19/1/": "2026-12-19",
-  "https://fieldhallevents.org/event/amanda-lynn-bacon-tinsel-twang-2/2026-12-19/2/": "2026-12-19",
   "https://fieldhallevents.org/event/b-b-me/": "2026-12-18",
   "https://fieldhallevents.org/event/beauty-beyond-the-frontlines-with-muhammed-muheisen/": "2026-12-18",
   "https://fieldhallevents.org/event/carmen/": "2026-12-18",
@@ -42,8 +40,7 @@
   "https://fieldhallevents.org/event/runa/": "2026-12-18",
   "https://fieldhallevents.org/event/saving-natures-symphony-with-ben-mirin/": "2026-12-18",
   "https://fieldhallevents.org/event/tentacle-tribe-prism/": "2026-12-18",
-  "https://fieldhallevents.org/event/the-new-shanghai-circus-amazing-acrobats/": "2026-12-18",
-  "https://fieldhallevents.org/event/tubachristmas/": "2026-12-19"
+  "https://fieldhallevents.org/event/the-new-shanghai-circus-amazing-acrobats/": "2026-12-18"
  },
  "guard": {
   "https://7cedars.com/specialevents/": "2026-12-17",
